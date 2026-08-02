@@ -8,22 +8,24 @@ globs: **/*.ts,**/*.tsx,**/*.js,**/*.jsx
 Read in order:
 
 1.
-workspace-status-standard.md
+/Users/paulhugel/Projects/GOVERNANCE/GOVERNANCE.md
 
 2.
-approval-authority-matrix.md
+/Users/paulhugel/Projects/GOVERNANCE/workspace-status-standard.md
 
 3.
-workspace-activity-log.md
+/Users/paulhugel/Projects/GOVERNANCE/approval-authority-matrix.md
 
 4.
-repository-index.md
+/Users/paulhugel/Projects/GOVERNANCE/workspace-activity-log.md
+
+5.
+/Users/paulhugel/Projects/repository-index.md
 
 Only then continue with:
 
 README.md
 AGENTS.md
-CLAUDE.md
 workflow documentation
 
 # Convex guidelines
