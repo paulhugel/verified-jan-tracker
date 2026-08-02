@@ -3,6 +3,29 @@ description: Guidelines and best practices for building Convex projects, includi
 globs: **/*.ts,**/*.tsx,**/*.js,**/*.jsx
 ---
 
+## MANDATORY GOVERNANCE STARTUP
+
+Read in order:
+
+1.
+workspace-status-standard.md
+
+2.
+approval-authority-matrix.md
+
+3.
+workspace-activity-log.md
+
+4.
+repository-index.md
+
+Only then continue with:
+
+README.md
+AGENTS.md
+CLAUDE.md
+workflow documentation
+
 # Convex guidelines
 ## Common mistakes to avoid
 - Do NOT use `useQuery` from `convex/react` — use `useSuspenseQuery` from `@tanstack/react-query` with `convexQuery` from `@convex-dev/react-query`.
