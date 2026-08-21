@@ -1,16 +1,17 @@
 import {
   HeadContent,
+  Link,
   Outlet,
   Scripts,
   createRootRouteWithContext,
-  Link,
 } from '@tanstack/react-router'
 import * as React from 'react'
-import type { QueryClient } from '@tanstack/react-query'
-import appCss from '~/styles/app.css?url'
+import { Analytics } from '@vercel/analytics/react'
+import { useState } from 'react'
 import { useAction } from 'convex/react'
 import { api } from 'convex/_generated/api'
-import { useState } from 'react'
+import type { QueryClient } from '@tanstack/react-query'
+import appCss from '~/styles/app.css?url'
 
 export const Route = createRootRouteWithContext<{
   queryClient: QueryClient
@@ -92,6 +93,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         {children}
+        <Analytics />
         <Scripts />
       </body>
     </html>
